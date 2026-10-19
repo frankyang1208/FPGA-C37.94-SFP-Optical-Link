@@ -1,0 +1,49 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "TX_FIBER",
+					"strict" : false
+				},
+				{
+					"name" : "FRAME_VALID",
+					"strict" : false
+				},
+				{
+					"name" : "TP2",
+					"strict" : false
+				},
+				{
+					"name" : "TP3",
+					"strict" : false
+				},
+				{
+					"name" : "TP4",
+					"strict" : false
+				},
+				{
+					"name" : "RX_CHANNEL[3]",
+					"strict" : false
+				},
+				{
+					"name" : "RX_CHANNEL[2]",
+					"strict" : false
+				},
+				{
+					"name" : "RX_CHANNEL[1]",
+					"strict" : false
+				},
+				{
+					"name" : "RX_CHANNEL[0]",
+					"strict" : false
+				},
+				{
+					"name" : "RX_FIBER",
+					"strict" : false
+				}
+			]
+		}
+	]
+}

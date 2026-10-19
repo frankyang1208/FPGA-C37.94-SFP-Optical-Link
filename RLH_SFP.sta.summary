@@ -1,0 +1,89 @@
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1200mV 100C Model Setup 'pll:inst101|altpll:altpll_component|pll_altpll1:auto_generated|wire_pll1_clk[1]'
+Slack : 24.627
+TNS   : 0.000
+
+Type  : Slow 1200mV 100C Model Setup 'pll:inst101|altpll:altpll_component|pll_altpll1:auto_generated|wire_pll1_clk[0]'
+Slack : 26.115
+TNS   : 0.000
+
+Type  : Slow 1200mV 100C Model Hold 'pll:inst101|altpll:altpll_component|pll_altpll1:auto_generated|wire_pll1_clk[1]'
+Slack : 0.415
+TNS   : 0.000
+
+Type  : Slow 1200mV 100C Model Hold 'pll:inst101|altpll:altpll_component|pll_altpll1:auto_generated|wire_pll1_clk[0]'
+Slack : 0.417
+TNS   : 0.000
+
+Type  : Slow 1200mV 100C Model Minimum Pulse Width 'clk_50'
+Slack : 9.879
+TNS   : 0.000
+
+Type  : Slow 1200mV 100C Model Minimum Pulse Width 'pll:inst101|altpll:altpll_component|pll_altpll1:auto_generated|wire_pll1_clk[1]'
+Slack : 14.996
+TNS   : 0.000
+
+Type  : Slow 1200mV 100C Model Minimum Pulse Width 'pll:inst101|altpll:altpll_component|pll_altpll1:auto_generated|wire_pll1_clk[0]'
+Slack : 243.843
+TNS   : 0.000
+
+Type  : Slow 1200mV -40C Model Setup 'pll:inst101|altpll:altpll_component|pll_altpll1:auto_generated|wire_pll1_clk[1]'
+Slack : 25.134
+TNS   : 0.000
+
+Type  : Slow 1200mV -40C Model Setup 'pll:inst101|altpll:altpll_component|pll_altpll1:auto_generated|wire_pll1_clk[0]'
+Slack : 26.567
+TNS   : 0.000
+
+Type  : Slow 1200mV -40C Model Hold 'pll:inst101|altpll:altpll_component|pll_altpll1:auto_generated|wire_pll1_clk[1]'
+Slack : 0.343
+TNS   : 0.000
+
+Type  : Slow 1200mV -40C Model Hold 'pll:inst101|altpll:altpll_component|pll_altpll1:auto_generated|wire_pll1_clk[0]'
+Slack : 0.344
+TNS   : 0.000
+
+Type  : Slow 1200mV -40C Model Minimum Pulse Width 'clk_50'
+Slack : 9.889
+TNS   : 0.000
+
+Type  : Slow 1200mV -40C Model Minimum Pulse Width 'pll:inst101|altpll:altpll_component|pll_altpll1:auto_generated|wire_pll1_clk[1]'
+Slack : 14.990
+TNS   : 0.000
+
+Type  : Slow 1200mV -40C Model Minimum Pulse Width 'pll:inst101|altpll:altpll_component|pll_altpll1:auto_generated|wire_pll1_clk[0]'
+Slack : 243.837
+TNS   : 0.000
+
+Type  : Fast 1200mV -40C Model Setup 'pll:inst101|altpll:altpll_component|pll_altpll1:auto_generated|wire_pll1_clk[1]'
+Slack : 27.625
+TNS   : 0.000
+
+Type  : Fast 1200mV -40C Model Setup 'pll:inst101|altpll:altpll_component|pll_altpll1:auto_generated|wire_pll1_clk[0]'
+Slack : 28.364
+TNS   : 0.000
+
+Type  : Fast 1200mV -40C Model Hold 'pll:inst101|altpll:altpll_component|pll_altpll1:auto_generated|wire_pll1_clk[1]'
+Slack : 0.179
+TNS   : 0.000
+
+Type  : Fast 1200mV -40C Model Hold 'pll:inst101|altpll:altpll_component|pll_altpll1:auto_generated|wire_pll1_clk[0]'
+Slack : 0.180
+TNS   : 0.000
+
+Type  : Fast 1200mV -40C Model Minimum Pulse Width 'clk_50'
+Slack : 9.629
+TNS   : 0.000
+
+Type  : Fast 1200mV -40C Model Minimum Pulse Width 'pll:inst101|altpll:altpll_component|pll_altpll1:auto_generated|wire_pll1_clk[1]'
+Slack : 15.053
+TNS   : 0.000
+
+Type  : Fast 1200mV -40C Model Minimum Pulse Width 'pll:inst101|altpll:altpll_component|pll_altpll1:auto_generated|wire_pll1_clk[0]'
+Slack : 243.899
+TNS   : 0.000
+
+------------------------------------------------------------
